@@ -6923,5 +6923,1814 @@
         ]
       }
     ]
+  },
+  {
+    "id": "volunteer-core-topics",
+    "title": "Aged care volunteer: Core topics",
+    "subtitle": "The five topics every volunteer needs",
+    "titleRu": "Пять обязательных тем для волонтера",
+    "locale": "en-AU",
+    "tipLabel": "Key points",
+    "lessons": [
+      {
+        "id": "vct-01",
+        "number": 1,
+        "title": "The Code of Conduct",
+        "titleRu": "Кодекс поведения",
+        "goal": "Know what the Aged Care Code of Conduct asks of every volunteer, and tell acceptable from unacceptable behaviour.",
+        "goalRu": "Знать, чего Кодекс поведения в aged care требует от каждого волонтера, и отличать допустимое поведение от недопустимого.",
+        "words": [
+          {
+            "text": "the Code of Conduct",
+            "translationRu": "кодекс поведения",
+            "note": "It applies to everyone in aged care, volunteers too.",
+            "noteRu": "Касается всех в aged care, и волонтеров тоже."
+          },
+          {
+            "text": "dignity and respect",
+            "translationRu": "достоинство и уважение"
+          },
+          {
+            "text": "privacy",
+            "translationRu": "приватность, личная жизнь"
+          },
+          {
+            "text": "It's your choice.",
+            "translationRu": "Решать вам.",
+            "note": "People have the right to make their own decisions.",
+            "noteRu": "У человека есть право принимать свои решения."
+          },
+          {
+            "text": "honest",
+            "translationRu": "честный"
+          },
+          {
+            "text": "safe and competent",
+            "translationRu": "безопасно и умело",
+            "note": "Only do what your role allows and what you are trained for.",
+            "noteRu": "Делайте только то, что разрешает роль и чему вас научили."
+          },
+          {
+            "text": "raise a concern",
+            "translationRu": "сообщить о проблеме"
+          },
+          {
+            "text": "neglect",
+            "translationRu": "пренебрежение, плохой уход"
+          },
+          {
+            "text": "May I come in?",
+            "translationRu": "Можно войти?"
+          },
+          {
+            "text": "I'd like to check that with the staff.",
+            "translationRu": "Я хочу уточнить это у персонала."
+          }
+        ],
+        "dialogue": [
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Good morning, Mrs Brown. May I come in?",
+            "translationRu": "Доброе утро, миссис Браун. Можно войти?"
+          },
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "Yes, love. Would you pick my clothes for today? You choose.",
+            "translationRu": "Да, дорогая. Выберешь мне одежду на сегодня? Ты решай."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "It's your choice, Mrs Brown. Would you like the blue cardigan or the green one?",
+            "translationRu": "Решать вам, миссис Браун. Голубую кофту или зеленую?"
+          },
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "The blue one. And here, take this ring. I want you to have it.",
+            "translationRu": "Голубую. И вот, возьми это кольцо. Хочу, чтобы оно было у тебя."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "That's very kind, but I'm not allowed to take gifts.",
+            "translationRu": "Это очень мило, но мне нельзя брать подарки."
+          },
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "You're an honest girl.",
+            "translationRu": "Ты честная девушка."
+          }
+        ],
+        "tip": {
+          "title": "The Code in plain words",
+          "rule": "The Code of Conduct sets out how everyone in aged care must behave, including volunteers. In plain words: 1. Respect people's right to speak up and make their own choices. 2. Treat everyone with dignity and respect, and value their differences. 3. Respect privacy. 4. Work safely and only within your role and training. 5. Be honest and open. 6. Raise concerns about safety or quality of care straight away. 7. Never take part in violence, discrimination, exploitation, neglect, abuse or sexual misconduct. 8. Help prevent these things and respond when they happen. If you are not sure what to do, ask your volunteer manager.",
+          "ruleRu": "Кодекс поведения описывает, как должны вести себя все в aged care, включая волонтеров. Простыми словами: 1. Уважайте право человека высказываться и самому принимать решения. 2. Относитесь ко всем с достоинством и уважением, цените различия. 3. Уважайте приватность. 4. Работайте безопасно и только в рамках своей роли и обучения. 5. Будьте честны и открыты. 6. Сразу сообщайте о проблемах с безопасностью и качеством ухода. 7. Никогда не участвуйте в насилии, дискриминации, эксплуатации, пренебрежении, жестоком обращении и сексуальных домогательствах. 8. Помогайте это предотвращать и реагируйте, когда это случается. Не уверены, как поступить, - спросите координатора волонтеров.",
+          "examples": [
+            "Treat people with dignity and respect.",
+            "Respect their choices.",
+            "Raise concerns straight away."
+          ]
+        },
+        "practice": [
+          {
+            "id": "vct-01-p1",
+            "kind": "listen",
+            "say": "Pick my clothes for today, love. You choose.",
+            "situation": "What does the resident say?",
+            "situationRu": "Что говорит жительница?",
+            "answer": "She wants you to choose her clothes",
+            "answerRu": "Она просит вас выбрать ей одежду",
+            "distractors": [
+              "She wants new clothes",
+              "She wants you to wash her clothes"
+            ],
+            "distractorsRu": [
+              "Она хочет новую одежду",
+              "Она просит постирать одежду"
+            ],
+            "explanation": "\"You choose\" means she asks you to decide. Give the choice back to her.",
+            "explanationRu": "\"You choose\" - решай ты. Верните выбор ей: предложите два варианта."
+          },
+          {
+            "id": "vct-01-p2",
+            "kind": "reply",
+            "situation": "A resident asks you to choose her clothes. What do you say?",
+            "situationRu": "Жительница просит выбрать ей одежду. Что сказать?",
+            "answer": "It's your choice. The blue one or the green one?",
+            "answerRu": "Решать вам. Голубую или зеленую?",
+            "distractors": [
+              "Wear the green one, it's better.",
+              "I don't care, any of them."
+            ],
+            "distractorsRu": [
+              "Наденьте зеленую, так лучше.",
+              "Мне все равно, любую."
+            ],
+            "explanation": "Support people to make their own decisions.",
+            "explanationRu": "Помогайте человеку принять свое решение."
+          },
+          {
+            "id": "vct-01-p3",
+            "kind": "scenario",
+            "situation": "A resident wants to skip lunch today. What do you do?",
+            "situationRu": "Жительница хочет сегодня пропустить обед. Что делать?",
+            "answer": "Respect her choice and let the staff know",
+            "answerRu": "Уважать ее выбор и сказать персоналу",
+            "distractors": [
+              "Insist that she eats",
+              "Say nothing to anyone"
+            ],
+            "distractorsRu": [
+              "Настаивать, чтобы она поела",
+              "Никому ничего не говорить"
+            ],
+            "explanation": "Her choice is respected, and staff need to know for her health.",
+            "explanationRu": "Ее выбор уважают, а персонал должен знать: это важно для здоровья."
+          },
+          {
+            "id": "vct-01-p4",
+            "kind": "scenario",
+            "situation": "A volunteer posts a photo with residents on social media without asking. Is this OK?",
+            "situationRu": "Волонтер выкладывает фото с жителями в соцсети, не спросив их. Так можно?",
+            "answer": "No: it breaks their privacy",
+            "answerRu": "Нет: это нарушает их приватность",
+            "distractors": [
+              "Yes, if the photo is nice",
+              "Yes, if no names are shown"
+            ],
+            "distractorsRu": [
+              "Да, если фото красивое",
+              "Да, если не видно имен"
+            ],
+            "explanation": "Privacy is part of the Code. No photos of residents.",
+            "explanationRu": "Приватность - часть Кодекса. Фото жителей делать нельзя."
+          },
+          {
+            "id": "vct-01-p5",
+            "kind": "reply",
+            "situation": "A resident offers you her ring as a gift. What do you say?",
+            "situationRu": "Жительница дарит вам свое кольцо. Что сказать?",
+            "answer": "That's very kind, but I'm not allowed to take gifts.",
+            "answerRu": "Это очень мило, но мне нельзя брать подарки.",
+            "distractors": [
+              "Thank you, I love it!",
+              "Only if your family agrees."
+            ],
+            "distractorsRu": [
+              "Спасибо, оно мне очень нравится!",
+              "Только если родные согласны."
+            ],
+            "explanation": "Taking gifts can be exploitation, even when kindly meant.",
+            "explanationRu": "Брать подарки - это может быть эксплуатацией, даже если от души."
+          }
+        ],
+        "check": [
+          {
+            "id": "vct-01-c1",
+            "kind": "scenario",
+            "situation": "Who does the Code of Conduct apply to?",
+            "situationRu": "К кому относится Кодекс поведения?",
+            "answer": "Everyone in aged care, volunteers too",
+            "answerRu": "Ко всем в aged care, и к волонтерам",
+            "distractors": [
+              "Only nurses",
+              "Only paid staff"
+            ],
+            "distractorsRu": [
+              "Только к медсестрам",
+              "Только к оплачиваемым сотрудникам"
+            ],
+            "explanation": "Volunteers are covered by the Code.",
+            "explanationRu": "Волонтеры тоже обязаны соблюдать Кодекс."
+          },
+          {
+            "id": "vct-01-c2",
+            "kind": "scenario",
+            "situation": "A staff member makes fun of a resident's accent. What do you do?",
+            "situationRu": "Сотрудник смеется над акцентом жителя. Что делать?",
+            "answer": "Tell your volunteer manager: it is disrespect and discrimination",
+            "answerRu": "Сказать координатору: это неуважение и дискриминация",
+            "distractors": [
+              "Laugh along to stay friendly",
+              "Ignore it, it's only a joke"
+            ],
+            "distractorsRu": [
+              "Посмеяться вместе, чтобы не ссориться",
+              "Не обращать внимания, это же шутка"
+            ],
+            "explanation": "Raise concerns about disrespect straight away.",
+            "explanationRu": "О неуважении сообщают сразу."
+          },
+          {
+            "id": "vct-01-c3",
+            "kind": "scenario",
+            "situation": "A resident asks you to change the dressing on her leg. What do you do?",
+            "situationRu": "Жительница просит сменить повязку на ноге. Что делать?",
+            "answer": "Say it is not your role and get the nurse",
+            "answerRu": "Сказать, что это не ваша роль, и позвать медсестру",
+            "distractors": [
+              "Change it carefully",
+              "Watch a video and then do it"
+            ],
+            "distractorsRu": [
+              "Аккуратно сменить",
+              "Посмотреть видео и сделать"
+            ],
+            "explanation": "Work only within your role and training.",
+            "explanationRu": "Действуйте только в рамках роли и обучения."
+          },
+          {
+            "id": "vct-01-c4",
+            "kind": "listen",
+            "say": "Can you keep a secret, love?",
+            "situation": "What does the resident say?",
+            "situationRu": "Что говорит житель?",
+            "answer": "He is asking if you can keep a secret",
+            "answerRu": "Он спрашивает, умеете ли вы хранить секреты",
+            "distractors": [
+              "He wants to tell you a joke",
+              "He wants you to leave"
+            ],
+            "distractorsRu": [
+              "Он хочет рассказать анекдот",
+              "Он хочет, чтобы вы ушли"
+            ],
+            "explanation": "Be careful: you can't promise to keep secrets about safety.",
+            "explanationRu": "Осторожно: секреты о безопасности обещать хранить нельзя."
+          },
+          {
+            "id": "vct-01-c5",
+            "kind": "reply",
+            "situation": "A resident asks you to give him his insulin. What do you say?",
+            "situationRu": "Житель просит сделать ему укол инсулина. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll get someone for you.",
+            "answerRu": "Я волонтер, мне это нельзя. Я позову кого-нибудь.",
+            "distractors": [
+              "Sure, show me how.",
+              "Do it yourself."
+            ],
+            "distractorsRu": [
+              "Конечно, покажите как.",
+              "Сделайте сами."
+            ],
+            "explanation": "Volunteers never give medicine.",
+            "explanationRu": "Волонтер никогда не дает лекарства."
+          }
+        ]
+      },
+      {
+        "id": "vct-02",
+        "number": 2,
+        "title": "Serious incidents (SIRS)",
+        "titleRu": "Серьезные инциденты (SIRS)",
+        "passPercent": 100,
+        "goal": "Know the eight types of reportable incidents, notice the signs of harm and tell the right person straight away.",
+        "goalRu": "Знать восемь видов инцидентов, о которых нужно сообщать, замечать признаки вреда и сразу говорить нужному человеку.",
+        "words": [
+          {
+            "text": "SIRS",
+            "translationRu": "SIRS",
+            "note": "Serious Incident Response Scheme: the national scheme for serious incidents in aged care.",
+            "noteRu": "Serious Incident Response Scheme: национальная система реагирования на серьезные инциденты в aged care."
+          },
+          {
+            "text": "reportable incident",
+            "translationRu": "инцидент, о котором нужно сообщить"
+          },
+          {
+            "text": "unreasonable use of force",
+            "translationRu": "необоснованное применение силы"
+          },
+          {
+            "text": "psychological or emotional abuse",
+            "translationRu": "психологическое или эмоциональное насилие"
+          },
+          {
+            "text": "unexpected death",
+            "translationRu": "неожиданная смерть"
+          },
+          {
+            "text": "stealing or financial coercion",
+            "translationRu": "кража или финансовое давление"
+          },
+          {
+            "text": "unexplained absence",
+            "translationRu": "необъяснимое отсутствие",
+            "note": "A resident goes missing from care.",
+            "noteRu": "Житель пропал."
+          },
+          {
+            "text": "Is everyone safe right now?",
+            "translationRu": "Сейчас все в безопасности?"
+          },
+          {
+            "text": "I need to report something.",
+            "translationRu": "Мне нужно кое о чем сообщить."
+          },
+          {
+            "text": "whistleblower",
+            "translationRu": "информатор",
+            "note": "A person who reports wrongdoing. The law protects them.",
+            "noteRu": "Человек, который сообщает о нарушениях. Закон его защищает."
+          }
+        ],
+        "dialogue": [
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Sam, I need to report something. Mr Wilson has a bruise on his face.",
+            "translationRu": "Сэм, мне нужно кое о чем сообщить. У мистера Уилсона синяк на лице."
+          },
+          {
+            "role": "staff",
+            "speaker": "Sam",
+            "text": "Thank you. Is he safe right now?",
+            "translationRu": "Спасибо. Он сейчас в безопасности?"
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Yes, he's in the lounge with the nurse.",
+            "translationRu": "Да, он в гостиной с медсестрой."
+          },
+          {
+            "role": "staff",
+            "speaker": "Sam",
+            "text": "Did he say what happened?",
+            "translationRu": "Он сказал, что случилось?"
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "He said, \"He pushed me.\" He wouldn't say who.",
+            "translationRu": "Он сказал: \"Он меня толкнул\". Кто - не сказал."
+          },
+          {
+            "role": "staff",
+            "speaker": "Sam",
+            "text": "You did the right thing. I'll take it from here.",
+            "translationRu": "Ты все сделала правильно. Дальше я сам."
+          }
+        ],
+        "tip": {
+          "title": "Eight types of reportable incidents",
+          "rule": "Under SIRS, providers must report these eight types of incidents: 1. unreasonable use of force; 2. unlawful sexual contact or inappropriate sexual conduct; 3. psychological or emotional abuse; 4. unexpected death; 5. stealing or financial coercion by a staff member; 6. neglect; 7. inappropriate use of restrictive practices; 8. unexplained absence from care. Signs to notice: new bruises or injuries, fear of a person, sudden changes in mood or behaviour, missing money or things, poor hygiene, hunger. What you do: make sure the person is safe right now, tell a staff member (not another volunteer) or your volunteer manager straight away, write down what you saw and heard, and follow your provider's policy. The provider reports to the Commission. You don't investigate. The law protects you when you report.",
+          "ruleRu": "По SIRS провайдер обязан сообщать о восьми видах инцидентов: 1. необоснованное применение силы; 2. незаконный сексуальный контакт или неподобающее сексуальное поведение; 3. психологическое или эмоциональное насилие; 4. неожиданная смерть; 5. кража или финансовое давление со стороны сотрудника; 6. пренебрежение; 7. неправомерное применение ограничительных мер; 8. необъяснимое отсутствие жителя. Признаки: новые синяки и травмы, страх перед кем-то, резкие перемены настроения и поведения, пропажа денег и вещей, плохая гигиена, голод. Что делать вам: убедиться, что человек сейчас в безопасности, сразу сказать сотруднику (не другому волонтеру) или координатору, записать, что видели и слышали, и следовать правилам организации. В Комиссию сообщает провайдер. Расследовать вы не должны. Закон защищает того, кто сообщает.",
+          "examples": [
+            "Make sure the person is safe.",
+            "Tell a staff member straight away.",
+            "Write down what you saw and heard."
+          ]
+        },
+        "practice": [
+          {
+            "id": "vct-02-p1",
+            "kind": "listen",
+            "say": "He pushed me. Don't tell anyone.",
+            "situation": "What does the resident tell you?",
+            "situationRu": "Что говорит вам житель?",
+            "answer": "Someone pushed him",
+            "answerRu": "Кто-то его толкнул",
+            "distractors": [
+              "He pushed the door",
+              "He wants to be pushed in his wheelchair"
+            ],
+            "distractorsRu": [
+              "Он толкнул дверь",
+              "Он хочет, чтобы его покатили в кресле"
+            ],
+            "explanation": "This could be unreasonable use of force. Report it straight away.",
+            "explanationRu": "Это может быть необоснованное применение силы. Сообщите сразу."
+          },
+          {
+            "id": "vct-02-p2",
+            "kind": "scenario",
+            "situation": "A resident tells you a staff member pushed her. What do you do first?",
+            "situationRu": "Жительница говорит, что сотрудник ее толкнул. Что сделать в первую очередь?",
+            "answer": "Make sure she is safe and tell a staff member or your manager straight away",
+            "answerRu": "Убедиться, что она в безопасности, и сразу сказать сотруднику или координатору",
+            "distractors": [
+              "Ask the staff member why he did it",
+              "Wait until your next shift"
+            ],
+            "distractorsRu": [
+              "Спросить сотрудника, зачем он так сделал",
+              "Подождать до следующей смены"
+            ],
+            "explanation": "Safety first, then report straight away. Don't investigate.",
+            "explanationRu": "Сначала безопасность, потом сразу сообщить. Не расследовать."
+          },
+          {
+            "id": "vct-02-p3",
+            "kind": "scenario",
+            "situation": "A resident who usually sits in the garden is nowhere to be found. What type of incident could this be?",
+            "situationRu": "Жителя, который обычно сидит в саду, нигде нет. Какой это может быть инцидент?",
+            "answer": "Unexplained absence from care",
+            "answerRu": "Необъяснимое отсутствие",
+            "distractors": [
+              "Neglect",
+              "Nothing, he went for a walk"
+            ],
+            "distractorsRu": [
+              "Пренебрежение",
+              "Ничего, он ушел гулять"
+            ],
+            "explanation": "Tell staff at once: a missing resident is a reportable incident.",
+            "explanationRu": "Сразу скажите персоналу: пропавший житель - инцидент, о котором сообщают."
+          },
+          {
+            "id": "vct-02-p4",
+            "kind": "scenario",
+            "situation": "A resident says a carer keeps \"borrowing\" money from her purse. What type of incident could this be?",
+            "situationRu": "Жительница говорит, что сиделка постоянно \"берет взаймы\" деньги из ее кошелька. Какой это инцидент?",
+            "answer": "Stealing or financial coercion by a staff member",
+            "answerRu": "Кража или финансовое давление со стороны сотрудника",
+            "distractors": [
+              "A private matter between them",
+              "Unexplained absence"
+            ],
+            "distractorsRu": [
+              "Их личное дело",
+              "Необъяснимое отсутствие"
+            ],
+            "explanation": "Report it straight away.",
+            "explanationRu": "Сообщите сразу."
+          },
+          {
+            "id": "vct-02-p5",
+            "kind": "reply",
+            "situation": "A resident asks you to unlock the side gate so he can go to the shops alone. What do you say?",
+            "situationRu": "Житель просит открыть калитку, чтобы сходить в магазин одному. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll get someone for you.",
+            "answerRu": "Я волонтер, мне это нельзя. Я позову кого-нибудь.",
+            "distractors": [
+              "Sure, here you go.",
+              "Be back by five."
+            ],
+            "distractorsRu": [
+              "Конечно, идите.",
+              "Вернитесь к пяти."
+            ],
+            "explanation": "Never open locked doors or gates. Get staff.",
+            "explanationRu": "Никогда не открывайте запертые двери и калитки. Позовите персонал."
+          }
+        ],
+        "check": [
+          {
+            "id": "vct-02-c1",
+            "kind": "scenario",
+            "situation": "Who do you report a concern to?",
+            "situationRu": "Кому вы сообщаете о проблеме?",
+            "answer": "A staff member or your volunteer manager",
+            "answerRu": "Сотруднику или координатору волонтеров",
+            "distractors": [
+              "Another volunteer",
+              "The resident's neighbour"
+            ],
+            "distractorsRu": [
+              "Другому волонтеру",
+              "Соседу жителя"
+            ],
+            "explanation": "Tell an aged care worker who is not a volunteer, or your manager.",
+            "explanationRu": "Скажите сотруднику (не волонтеру) или координатору."
+          },
+          {
+            "id": "vct-02-c2",
+            "kind": "scenario",
+            "situation": "You see a carer shouting at a resident and calling him useless. What type of incident is this?",
+            "situationRu": "Вы видите, как сиделка кричит на жителя и называет его никчемным. Какой это инцидент?",
+            "answer": "Psychological or emotional abuse",
+            "answerRu": "Психологическое или эмоциональное насилие",
+            "distractors": [
+              "Normal stress at work",
+              "Unexplained absence"
+            ],
+            "distractorsRu": [
+              "Обычный стресс на работе",
+              "Необъяснимое отсутствие"
+            ],
+            "explanation": "Words can be abuse too. Report it.",
+            "explanationRu": "Слова тоже бывают насилием. Сообщите."
+          },
+          {
+            "id": "vct-02-c3",
+            "kind": "scenario",
+            "situation": "A resident has been left in a wet bed all morning and hasn't had breakfast. What type of incident could this be?",
+            "situationRu": "Жительница все утро лежит в мокрой постели и не завтракала. Какой это может быть инцидент?",
+            "answer": "Neglect",
+            "answerRu": "Пренебрежение",
+            "distractors": [
+              "Her own choice",
+              "Unexpected death"
+            ],
+            "distractorsRu": [
+              "Ее собственный выбор",
+              "Неожиданная смерть"
+            ],
+            "explanation": "Basic needs not met can be neglect.",
+            "explanationRu": "Невыполненные базовые потребности могут быть пренебрежением."
+          },
+          {
+            "id": "vct-02-c4",
+            "kind": "scenario",
+            "situation": "You reported a concern. Do you need to find out who did it?",
+            "situationRu": "Вы сообщили о проблеме. Нужно ли вам выяснить, кто виноват?",
+            "answer": "No: the provider deals with it, you don't investigate",
+            "answerRu": "Нет: этим занимается провайдер, вы не расследуете",
+            "distractors": [
+              "Yes, ask the other residents",
+              "Yes, ask the staff"
+            ],
+            "distractorsRu": [
+              "Да, расспросить других жителей",
+              "Да, расспросить персонал"
+            ],
+            "explanation": "Report, write it down, then let the provider handle it.",
+            "explanationRu": "Сообщить, записать, дальше занимается провайдер."
+          },
+          {
+            "id": "vct-02-c5",
+            "kind": "reply",
+            "situation": "You are worried about something you saw. How do you start with the staff member?",
+            "situationRu": "Вас беспокоит то, что вы видели. Как начать разговор с сотрудником?",
+            "answer": "I need to report something.",
+            "answerRu": "Мне нужно кое о чем сообщить.",
+            "distractors": [
+              "It's probably nothing, but...",
+              "Can I tell you a secret?"
+            ],
+            "distractorsRu": [
+              "Наверное, ерунда, но...",
+              "Можно рассказать секрет?"
+            ],
+            "explanation": "Be clear and direct.",
+            "explanationRu": "Говорите прямо и ясно."
+          }
+        ]
+      },
+      {
+        "id": "vct-03",
+        "number": 3,
+        "title": "Complaints and feedback",
+        "titleRu": "Жалобы и отзывы",
+        "goal": "Know that residents can complain without fear, listen well, and pass concerns to the right people.",
+        "goalRu": "Знать, что жители могут жаловаться без страха, внимательно выслушать и передать вопрос нужным людям.",
+        "words": [
+          {
+            "text": "complaint",
+            "translationRu": "жалоба"
+          },
+          {
+            "text": "feedback",
+            "translationRu": "отзыв, обратная связь"
+          },
+          {
+            "text": "I'm sorry to hear that.",
+            "translationRu": "Мне жаль это слышать."
+          },
+          {
+            "text": "Thank you for telling me.",
+            "translationRu": "Спасибо, что сказали."
+          },
+          {
+            "text": "Would you like me to tell the staff?",
+            "translationRu": "Хотите, я скажу персоналу?"
+          },
+          {
+            "text": "without fear",
+            "translationRu": "без страха"
+          },
+          {
+            "text": "advocate",
+            "translationRu": "защитник, представитель",
+            "note": "An independent person who helps an older person speak up.",
+            "noteRu": "Независимый человек, который помогает пожилому человеку отстоять свои интересы."
+          },
+          {
+            "text": "the Commission",
+            "translationRu": "Комиссия",
+            "note": "The Aged Care Quality and Safety Commission. It receives complaints too.",
+            "noteRu": "Комиссия по качеству и безопасности ухода. Она тоже принимает жалобы."
+          },
+          {
+            "text": "to whinge",
+            "translationRu": "ныть, жаловаться",
+            "note": "\"I don't want to whinge, but...\" - often something important follows.",
+            "noteRu": "\"I don't want to whinge, but...\" - \"не хочу ныть, но...\": дальше часто что-то важное.",
+            "aussie": true
+          }
+        ],
+        "dialogue": [
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "I don't want to whinge, love, but my meals are always cold.",
+            "translationRu": "Не хочу ныть, дорогая, но еда у меня всегда холодная."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "I'm sorry to hear that. Thank you for telling me.",
+            "translationRu": "Мне жаль это слышать. Спасибо, что сказали."
+          },
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "I'm afraid they'll be cross with me if I complain.",
+            "translationRu": "Боюсь, на меня рассердятся, если я пожалуюсь."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "You have the right to complain without fear. Would you like me to tell the staff?",
+            "translationRu": "У вас есть право жаловаться без страха. Хотите, я скажу персоналу?"
+          },
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "Yes, please.",
+            "translationRu": "Да, пожалуйста."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Sam, Mrs Brown says her meals are always cold. She'd like someone to talk to her about it.",
+            "translationRu": "Сэм, миссис Браун говорит, что еда у нее всегда холодная. Она хочет, чтобы с ней об этом поговорили."
+          },
+          {
+            "role": "staff",
+            "speaker": "Sam",
+            "text": "Thanks, I'll talk to her today.",
+            "translationRu": "Спасибо, сегодня с ней поговорю."
+          }
+        ],
+        "tip": {
+          "title": "Complaints and feedback",
+          "rule": "Under the Statement of Rights, older people can raise concerns, give feedback or complain without fear of punishment or unfair treatment. Residents often tell a volunteer first. What you do: listen respectfully, thank them, and pass the concern to a staff member or your volunteer manager. You don't act on their behalf and you don't investigate. Residents can also go straight to the Aged Care Quality and Safety Commission, or get help from an independent advocate (OPAN). Whistleblowers are protected: if someone tells you about serious wrongdoing, keep it confidential and tell your volunteer manager as soon as possible, or contact the Commission.",
+          "ruleRu": "По Statement of Rights пожилые люди могут высказывать опасения, давать отзывы и жаловаться без страха наказания или несправедливого отношения. Часто жители сначала говорят волонтеру. Что делать: выслушать с уважением, поблагодарить и передать вопрос сотруднику или координатору. Вы не действуете от имени жителя и не расследуете. Жители также могут обратиться прямо в Комиссию по качеству и безопасности ухода или получить помощь независимого защитника (OPAN). Информаторы под защитой закона: если вам рассказали о серьезном нарушении, держите это в тайне и как можно скорее скажите координатору или обратитесь в Комиссию.",
+          "examples": [
+            "Listen, thank them and pass it on.",
+            "You don't investigate.",
+            "People can complain without fear."
+          ]
+        },
+        "practice": [
+          {
+            "id": "vct-03-p1",
+            "kind": "slang",
+            "say": "I don't want to whinge, but...",
+            "situation": "What does the resident mean?",
+            "situationRu": "Что имеет в виду жительница?",
+            "answer": "I don't want to complain, but...",
+            "answerRu": "Я не хочу жаловаться, но...",
+            "distractors": [
+              "I don't want to eat, but...",
+              "I don't want to sing, but..."
+            ],
+            "distractorsRu": [
+              "Я не хочу есть, но...",
+              "Я не хочу петь, но..."
+            ],
+            "explanation": "To whinge is to complain. Listen: something important may follow.",
+            "explanationRu": "Whinge - ныть, жаловаться. Слушайте: дальше может быть важное."
+          },
+          {
+            "id": "vct-03-p2",
+            "kind": "reply",
+            "situation": "A resident complains that her meals are always cold. What do you say first?",
+            "situationRu": "Жительница жалуется, что еда всегда холодная. Что сказать сначала?",
+            "answer": "I'm sorry to hear that. Thank you for telling me.",
+            "answerRu": "Мне жаль это слышать. Спасибо, что сказали.",
+            "distractors": [
+              "The kitchen is very busy, you know.",
+              "Everyone gets the same food."
+            ],
+            "distractorsRu": [
+              "Кухня ведь очень загружена.",
+              "Всем дают одно и то же."
+            ],
+            "explanation": "Listen and thank them. Don't make excuses for the provider.",
+            "explanationRu": "Выслушайте и поблагодарите. Не оправдывайте организацию."
+          },
+          {
+            "id": "vct-03-p3",
+            "kind": "scenario",
+            "situation": "A resident is afraid staff will be cross if she complains. What do you tell her?",
+            "situationRu": "Жительница боится, что персонал рассердится, если она пожалуется. Что ей сказать?",
+            "answer": "She has the right to complain without fear",
+            "answerRu": "У нее есть право жаловаться без страха",
+            "distractors": [
+              "It's better not to make trouble",
+              "You will complain for her in your name"
+            ],
+            "distractorsRu": [
+              "Лучше не создавать проблем",
+              "Вы пожалуетесь от своего имени"
+            ],
+            "explanation": "No punishment or unfair treatment for complaining.",
+            "explanationRu": "За жалобу нельзя наказывать или хуже относиться."
+          },
+          {
+            "id": "vct-03-p4",
+            "kind": "scenario",
+            "situation": "A resident is unhappy with how his complaint was handled. Who else can he contact?",
+            "situationRu": "Житель недоволен, как разобрали его жалобу. Куда еще он может обратиться?",
+            "answer": "The Commission or an advocate (OPAN)",
+            "answerRu": "В Комиссию или к защитнику (OPAN)",
+            "distractors": [
+              "Nobody, it's over",
+              "The newspaper"
+            ],
+            "distractorsRu": [
+              "Никуда, все закончено",
+              "В газету"
+            ],
+            "explanation": "Complaints can go straight to the Commission. Advocates help too.",
+            "explanationRu": "Жаловаться можно прямо в Комиссию. Защитники тоже помогают."
+          },
+          {
+            "id": "vct-03-p5",
+            "kind": "reply",
+            "situation": "A resident asks you to write and sign a complaint letter for him. What do you say?",
+            "situationRu": "Житель просит написать и подписать за него жалобу. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll ask the staff to help you.",
+            "answerRu": "Я волонтер, мне это нельзя. Я попрошу персонал вам помочь.",
+            "distractors": [
+              "Sure, I'll sign it for you.",
+              "Complaints don't help."
+            ],
+            "distractorsRu": [
+              "Конечно, подпишу за вас.",
+              "Жалобы не помогают."
+            ],
+            "explanation": "You don't act on their behalf. Staff or an advocate can help.",
+            "explanationRu": "Вы не действуете от имени жителя. Помогут персонал или защитник."
+          }
+        ],
+        "check": [
+          {
+            "id": "vct-03-c1",
+            "kind": "listen",
+            "say": "I'm afraid they'll be cross with me if I complain.",
+            "situation": "What is the resident worried about?",
+            "situationRu": "О чем беспокоится жительница?",
+            "answer": "That staff will be cross if she complains",
+            "answerRu": "Что персонал рассердится, если она пожалуется",
+            "distractors": [
+              "That the food is too hot",
+              "That she has no visitors"
+            ],
+            "distractorsRu": [
+              "Что еда слишком горячая",
+              "Что к ней никто не приходит"
+            ],
+            "explanation": "\"Cross\" means angry.",
+            "explanationRu": "\"Cross\" - сердитый."
+          },
+          {
+            "id": "vct-03-c2",
+            "kind": "scenario",
+            "situation": "A resident complains about a carer. What do you do?",
+            "situationRu": "Жительница жалуется на сиделку. Что делать?",
+            "answer": "Listen, thank her, and pass it to a staff member or your manager",
+            "answerRu": "Выслушать, поблагодарить и передать сотруднику или координатору",
+            "distractors": [
+              "Talk to the carer yourself",
+              "Tell her not to worry about it"
+            ],
+            "distractorsRu": [
+              "Самой поговорить с сиделкой",
+              "Сказать, чтобы не переживала"
+            ],
+            "explanation": "Pass it on; don't investigate.",
+            "explanationRu": "Передайте, не расследуйте."
+          },
+          {
+            "id": "vct-03-c3",
+            "kind": "scenario",
+            "situation": "A staff member quietly tells you about serious wrongdoing at the home. What do you do?",
+            "situationRu": "Сотрудник тихо рассказывает вам о серьезном нарушении в доме. Что делать?",
+            "answer": "Keep it confidential and tell your volunteer manager as soon as possible",
+            "answerRu": "Сохранить в тайне и как можно скорее сказать координатору",
+            "distractors": [
+              "Tell the other volunteers",
+              "Post about it online"
+            ],
+            "distractorsRu": [
+              "Рассказать другим волонтерам",
+              "Написать об этом в интернете"
+            ],
+            "explanation": "This can be a protected whistleblower disclosure.",
+            "explanationRu": "Это может быть защищенное сообщение информатора."
+          },
+          {
+            "id": "vct-03-c4",
+            "kind": "scenario",
+            "situation": "Can a resident complain straight to the Commission?",
+            "situationRu": "Может ли жительница пожаловаться прямо в Комиссию?",
+            "answer": "Yes, any time",
+            "answerRu": "Да, в любой момент",
+            "distractors": [
+              "Only after the provider says no",
+              "No, only family can"
+            ],
+            "distractorsRu": [
+              "Только после отказа провайдера",
+              "Нет, только родственники"
+            ],
+            "explanation": "The Commission receives complaints directly.",
+            "explanationRu": "Комиссия принимает жалобы напрямую."
+          },
+          {
+            "id": "vct-03-c5",
+            "kind": "reply",
+            "situation": "A resident gives you good feedback about a carer. What do you say?",
+            "situationRu": "Жительница хвалит сиделку. Что сказать?",
+            "answer": "That's lovely. Would you like me to pass that on?",
+            "answerRu": "Как хорошо. Хотите, я передам?",
+            "distractors": [
+              "OK.",
+              "Feedback is only for problems."
+            ],
+            "distractorsRu": [
+              "Ладно.",
+              "Отзывы бывают только о проблемах."
+            ],
+            "explanation": "Good feedback matters too.",
+            "explanationRu": "Хорошие отзывы тоже важны."
+          }
+        ]
+      },
+      {
+        "id": "vct-04",
+        "number": 4,
+        "title": "Elder abuse and advocacy",
+        "titleRu": "Жестокое обращение и защита прав",
+        "goal": "Recognise the types and signs of elder abuse, know who to tell, and help a resident reach an independent advocate.",
+        "goalRu": "Узнавать виды и признаки жестокого обращения с пожилыми, знать, кому сообщить, и помочь жителю связаться с независимым защитником.",
+        "words": [
+          {
+            "text": "elder abuse",
+            "translationRu": "жестокое обращение с пожилыми",
+            "note": "It is often done by someone the person trusts, such as family.",
+            "noteRu": "Часто это делает человек, которому доверяют, например родственник."
+          },
+          {
+            "text": "physical abuse",
+            "translationRu": "физическое насилие"
+          },
+          {
+            "text": "financial abuse",
+            "translationRu": "финансовое злоупотребление"
+          },
+          {
+            "text": "social abuse",
+            "translationRu": "социальная изоляция",
+            "note": "Keeping someone away from friends, family or activities.",
+            "noteRu": "Человека не пускают к друзьям, родным, на занятия."
+          },
+          {
+            "text": "advocacy",
+            "translationRu": "защита интересов"
+          },
+          {
+            "text": "OPAN",
+            "translationRu": "OPAN",
+            "note": "Older Persons Advocacy Network: free, independent advocates for older people. Phone 1800 700 600.",
+            "noteRu": "Older Persons Advocacy Network: бесплатные независимые защитники пожилых. Телефон 1800 700 600."
+          },
+          {
+            "text": "Is anyone making you do things you don't want to?",
+            "translationRu": "Кто-то заставляет вас делать то, чего вы не хотите?"
+          },
+          {
+            "text": "You can talk to an advocate for free.",
+            "translationRu": "Вы можете бесплатно поговорить с защитником."
+          },
+          {
+            "text": "He's always on at me.",
+            "translationRu": "Он все время на меня давит.",
+            "note": "To be on at someone: to nag or pressure them.",
+            "noteRu": "Be on at someone - постоянно пилить, давить.",
+            "aussie": true
+          }
+        ],
+        "dialogue": [
+          {
+            "role": "resident",
+            "speaker": "Mr Wilson",
+            "text": "My son's always on at me to sign papers about my house.",
+            "translationRu": "Сын все время давит на меня, чтобы я подписал бумаги на дом."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "That sounds hard. Do you want to sign them?",
+            "translationRu": "Звучит тяжело. А вы хотите их подписывать?"
+          },
+          {
+            "role": "resident",
+            "speaker": "Mr Wilson",
+            "text": "No. But he gets angry. He took my bank card too.",
+            "translationRu": "Нет. Но он злится. И банковскую карту мою забрал."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Thank you for telling me. You can talk to an advocate for free. They're on your side.",
+            "translationRu": "Спасибо, что рассказали. Вы можете бесплатно поговорить с защитником. Он на вашей стороне."
+          },
+          {
+            "role": "resident",
+            "speaker": "Mr Wilson",
+            "text": "Can you help me call them?",
+            "translationRu": "Поможешь мне позвонить им?"
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "I'll tell the staff today, and they can help you call OPAN.",
+            "translationRu": "Я сегодня скажу персоналу, и они помогут вам позвонить в OPAN."
+          }
+        ],
+        "tip": {
+          "title": "Elder abuse and advocacy",
+          "rule": "Elder abuse is harm to an older person by someone they trust, often family. Types: physical, emotional or psychological, financial, sexual, social (keeping them away from people) and neglect. Signs: fear of a certain person, new injuries, missing money or things, sudden changes to a will or property papers, being kept from visitors, withdrawal and sadness. Risk is higher with dementia, isolation and dependence on others. What you do: listen, don't promise to keep it secret, write down what you saw and heard, and tell a staff member or your volunteer manager straight away. Advocacy means helping a person speak up for their own wishes. OPAN gives free, independent advocacy: 1800 700 600. You can tell the resident about it and ask staff to help them make contact.",
+          "ruleRu": "Жестокое обращение с пожилыми - вред от человека, которому они доверяют, часто от родственника. Виды: физическое, эмоциональное или психологическое, финансовое, сексуальное, социальное (изоляция от людей) и пренебрежение. Признаки: страх перед определенным человеком, новые травмы, пропажа денег и вещей, внезапные изменения в завещании или документах на имущество, к человеку не пускают гостей, замкнутость и грусть. Риск выше при деменции, одиночестве и зависимости от других. Что делать: выслушать, не обещать хранить тайну, записать, что видели и слышали, и сразу сказать сотруднику или координатору. Защита интересов - помощь человеку высказать свои желания. OPAN дает бесплатную независимую помощь: 1800 700 600. Можно рассказать о нем жителю и попросить персонал помочь связаться.",
+          "examples": [
+            "Listen and don't promise to keep it secret.",
+            "Tell staff straight away.",
+            "OPAN advocates are free and independent."
+          ]
+        },
+        "practice": [
+          {
+            "id": "vct-04-p1",
+            "kind": "listen",
+            "say": "My son's always on at me to sign papers about my house.",
+            "situation": "What does the resident tell you?",
+            "situationRu": "Что говорит вам житель?",
+            "answer": "His son pressures him to sign papers about his house",
+            "answerRu": "Сын давит на него, чтобы он подписал бумаги на дом",
+            "distractors": [
+              "His son is buying him a house",
+              "He wants to sell his house"
+            ],
+            "distractorsRu": [
+              "Сын покупает ему дом",
+              "Он хочет продать дом"
+            ],
+            "explanation": "\"On at me\" means pressuring. This can be financial abuse.",
+            "explanationRu": "\"On at me\" - давит. Это может быть финансовым злоупотреблением."
+          },
+          {
+            "id": "vct-04-p2",
+            "kind": "scenario",
+            "situation": "A daughter never lets her mother join activities and turns away her friends. What type of abuse could this be?",
+            "situationRu": "Дочь не пускает мать на занятия и выпроваживает ее друзей. Какой это вид жестокого обращения?",
+            "answer": "Social abuse",
+            "answerRu": "Социальная изоляция",
+            "distractors": [
+              "Good care",
+              "Physical abuse"
+            ],
+            "distractorsRu": [
+              "Хорошая забота",
+              "Физическое насилие"
+            ],
+            "explanation": "Keeping someone from people and activities is social abuse.",
+            "explanationRu": "Изоляция от людей и занятий - социальное насилие."
+          },
+          {
+            "id": "vct-04-p3",
+            "kind": "scenario",
+            "situation": "A resident tells you about abuse and asks you not to tell anyone. What do you do?",
+            "situationRu": "Жилец рассказывает о жестоком обращении и просит никому не говорить. Что делать?",
+            "answer": "Explain kindly that you must tell staff to keep him safe, then tell them",
+            "answerRu": "Мягко объяснить, что ради его безопасности вы должны сказать персоналу, и сказать",
+            "distractors": [
+              "Promise to keep the secret",
+              "Call his family yourself"
+            ],
+            "distractorsRu": [
+              "Пообещать хранить тайну",
+              "Самой позвонить его родным"
+            ],
+            "explanation": "Never promise to keep abuse secret.",
+            "explanationRu": "Никогда не обещайте хранить в тайне жестокое обращение."
+          },
+          {
+            "id": "vct-04-p4",
+            "kind": "reply",
+            "situation": "A resident feels nobody listens to her about her care. What can you tell her?",
+            "situationRu": "Жительнице кажется, что никто не слушает ее мнение об уходе. Что можно ей сказать?",
+            "answer": "You can talk to an advocate for free. They're on your side.",
+            "answerRu": "Вы можете бесплатно поговорить с защитником. Он на вашей стороне.",
+            "distractors": [
+              "That's just how it is here.",
+              "I'll be your advocate."
+            ],
+            "distractorsRu": [
+              "Здесь так заведено.",
+              "Я буду вашим защитником."
+            ],
+            "explanation": "Advocates are independent and free. You are not the advocate.",
+            "explanationRu": "Защитники независимы и бесплатны. Защитник - не вы."
+          },
+          {
+            "id": "vct-04-p5",
+            "kind": "reply",
+            "situation": "A resident asks you to take money out of the bank for him with his card. What do you say?",
+            "situationRu": "Житель просит снять для него деньги в банке его картой. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll ask the staff.",
+            "answerRu": "Я волонтер, мне это нельзя. Я спрошу персонал.",
+            "distractors": [
+              "Sure, what's the PIN?",
+              "Only fifty dollars, OK?"
+            ],
+            "distractorsRu": [
+              "Конечно, какой пин-код?",
+              "Только пятьдесят долларов, хорошо?"
+            ],
+            "explanation": "Never handle a resident's money or cards.",
+            "explanationRu": "Никогда не берите деньги и карты жителей."
+          }
+        ],
+        "check": [
+          {
+            "id": "vct-04-c1",
+            "kind": "scenario",
+            "situation": "Who usually commits elder abuse?",
+            "situationRu": "Кто чаще всего жестоко обращается с пожилыми?",
+            "answer": "Someone the person trusts, often family",
+            "answerRu": "Тот, кому человек доверяет, часто родственник",
+            "distractors": [
+              "Always strangers",
+              "Only staff"
+            ],
+            "distractorsRu": [
+              "Всегда незнакомцы",
+              "Только персонал"
+            ],
+            "explanation": "Abuse often happens in a relationship of trust.",
+            "explanationRu": "Жестокое обращение часто бывает там, где есть доверие."
+          },
+          {
+            "id": "vct-04-c2",
+            "kind": "scenario",
+            "situation": "After a visit from her nephew, a resident's savings book is missing and she seems scared. What do you do?",
+            "situationRu": "После визита племянника у жительницы пропала сберкнижка, и она выглядит испуганной. Что делать?",
+            "answer": "Write down what you noticed and tell staff straight away",
+            "answerRu": "Записать, что заметили, и сразу сказать персоналу",
+            "distractors": [
+              "Ask the nephew to give it back",
+              "Search his bag"
+            ],
+            "distractorsRu": [
+              "Попросить племянника вернуть",
+              "Обыскать его сумку"
+            ],
+            "explanation": "Possible financial abuse. Report it; don't confront anyone.",
+            "explanationRu": "Возможно финансовое злоупотребление. Сообщите, ни с кем не выясняйте."
+          },
+          {
+            "id": "vct-04-c3",
+            "kind": "scenario",
+            "situation": "What is OPAN?",
+            "situationRu": "Что такое OPAN?",
+            "answer": "A free, independent advocacy service for older people",
+            "answerRu": "Бесплатная независимая служба защиты интересов пожилых",
+            "distractors": [
+              "The nurses' union",
+              "A cleaning company"
+            ],
+            "distractorsRu": [
+              "Профсоюз медсестер",
+              "Клининговая компания"
+            ],
+            "explanation": "Older Persons Advocacy Network, 1800 700 600.",
+            "explanationRu": "Older Persons Advocacy Network, 1800 700 600."
+          },
+          {
+            "id": "vct-04-c4",
+            "kind": "listen",
+            "say": "I get frightened when my son comes.",
+            "situation": "What does the resident say?",
+            "situationRu": "Что говорит жительница?",
+            "answer": "She is scared when her son visits",
+            "answerRu": "Ей страшно, когда приходит сын",
+            "distractors": [
+              "She is happy when her son visits",
+              "Her son never visits"
+            ],
+            "distractorsRu": [
+              "Она рада, когда приходит сын",
+              "Сын никогда не приходит"
+            ],
+            "explanation": "Fear of a certain person is a warning sign.",
+            "explanationRu": "Страх перед определенным человеком - тревожный признак."
+          },
+          {
+            "id": "vct-04-c5",
+            "kind": "reply",
+            "situation": "A resident with bruises says, \"Please don't tell.\" What do you say?",
+            "situationRu": "Жительница с синяками говорит: \"Только никому не говорите\". Что ответить?",
+            "answer": "I care about you, so I need to tell someone who can help.",
+            "answerRu": "Вы мне дороги, поэтому я должна сказать тому, кто может помочь.",
+            "distractors": [
+              "OK, I promise.",
+              "It's none of my business."
+            ],
+            "distractorsRu": [
+              "Хорошо, обещаю.",
+              "Это не мое дело."
+            ],
+            "explanation": "Kind and honest: you can't keep it secret.",
+            "explanationRu": "Мягко и честно: тайну хранить нельзя."
+          }
+        ]
+      },
+      {
+        "id": "vct-05",
+        "number": 5,
+        "title": "Diversity and inclusion",
+        "titleRu": "Разнообразие и инклюзия",
+        "goal": "Respect each person's background, identity and life story, notice barriers to care, and communicate in an inclusive way.",
+        "goalRu": "Уважать происхождение, идентичность и историю жизни каждого, замечать барьеры к уходу и общаться инклюзивно.",
+        "words": [
+          {
+            "text": "diversity",
+            "translationRu": "разнообразие"
+          },
+          {
+            "text": "inclusion",
+            "translationRu": "инклюзия, включенность"
+          },
+          {
+            "text": "culturally and linguistically diverse (CALD)",
+            "translationRu": "из другой культуры и с другим языком",
+            "note": "People from many cultures and languages.",
+            "noteRu": "Люди разных культур и языков."
+          },
+          {
+            "text": "Aboriginal and Torres Strait Islander peoples",
+            "translationRu": "аборигены и жители островов Торресова пролива"
+          },
+          {
+            "text": "LGBTI",
+            "translationRu": "ЛГБТИ"
+          },
+          {
+            "text": "veteran",
+            "translationRu": "ветеран"
+          },
+          {
+            "text": "Care Leavers",
+            "translationRu": "выпускники детских учреждений",
+            "note": "People who grew up in orphanages or children's homes. Some were harmed there.",
+            "noteRu": "Люди, выросшие в детских домах. Некоторые пострадали там."
+          },
+          {
+            "text": "interpreter",
+            "translationRu": "переводчик (устный)",
+            "note": "Use a professional interpreter, not family, for important talks.",
+            "noteRu": "Для важных разговоров нужен профессиональный переводчик, а не родственник."
+          },
+          {
+            "text": "What would you like me to call you?",
+            "translationRu": "Как мне к вам обращаться?"
+          },
+          {
+            "text": "Is there anything important to you that I should know?",
+            "translationRu": "Есть что-то важное для вас, что мне стоит знать?"
+          }
+        ],
+        "dialogue": [
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Good morning, Mr Wilson. Is that a photo of your family?",
+            "translationRu": "Доброе утро, мистер Уилсон. Это фото вашей семьи?"
+          },
+          {
+            "role": "resident",
+            "speaker": "Mr Wilson",
+            "text": "That's me and my partner, Tom. Fifty years together.",
+            "translationRu": "Это я и мой партнер Том. Пятьдесят лет вместе."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Fifty years! That's wonderful. Tell me about him.",
+            "translationRu": "Пятьдесят лет! Чудесно. Расскажите о нем."
+          },
+          {
+            "role": "resident",
+            "speaker": "Mr Wilson",
+            "text": "Most people here don't ask. They just go quiet.",
+            "translationRu": "Здесь почти никто не спрашивает. Просто замолкают."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "I'm glad you told me. Is there anything important to you that I should know?",
+            "translationRu": "Я рада, что вы рассказали. Есть что-то важное для вас, что мне стоит знать?"
+          },
+          {
+            "role": "resident",
+            "speaker": "Mr Wilson",
+            "text": "Just treat me like a person, love.",
+            "translationRu": "Просто относись ко мне как к человеку, дорогая."
+          }
+        ],
+        "tip": {
+          "title": "Diversity and inclusion",
+          "rule": "Every older person has the right to dignity and respect, whatever their background, identity or life story. Groups with special needs include Aboriginal and Torres Strait Islander peoples, people from culturally and linguistically diverse backgrounds, LGBTI people, veterans, Care Leavers and Forgotten Australians, people who have been homeless, and people with disability. Barriers to care: language, past trauma or discrimination, distrust of institutions, not knowing their rights. How to be inclusive: don't assume, ask (\"What would you like me to call you?\"); use the words the person uses for themselves and their partner; respect cultural and religious practices; use a professional interpreter for important talks; treat everyone the same way, with dignity. Your own beliefs stay private. If you see discrimination, tell your volunteer manager.",
+          "ruleRu": "У каждого пожилого человека есть право на достоинство и уважение, каким бы ни было его происхождение, идентичность или история жизни. Особые потребности бывают у аборигенов и жителей островов Торресова пролива, людей из других культур и с другим языком, ЛГБТИ, ветеранов, выпускников детских учреждений (Care Leavers и Forgotten Australians), бывших бездомных, людей с инвалидностью. Барьеры к уходу: язык, травма или дискриминация в прошлом, недоверие к учреждениям, незнание своих прав. Как быть инклюзивным: не делайте выводов, спрашивайте (\"What would you like me to call you?\"); используйте те слова, которыми человек называет себя и своего партнера; уважайте культурные и религиозные обычаи; для важных разговоров зовите профессионального переводчика; относитесь ко всем одинаково, с достоинством. Ваши личные взгляды остаются при вас. Видите дискриминацию - скажите координатору.",
+          "examples": [
+            "Don't assume. Ask.",
+            "Use the words the person uses.",
+            "Treat everyone with dignity."
+          ]
+        },
+        "practice": [
+          {
+            "id": "vct-05-p1",
+            "kind": "listen",
+            "say": "That's me and my partner, Tom. Fifty years together.",
+            "situation": "What does the resident tell you?",
+            "situationRu": "Что рассказывает житель?",
+            "answer": "The man in the photo is his partner, Tom",
+            "answerRu": "Мужчина на фото - его партнер Том",
+            "distractors": [
+              "Tom is his business partner",
+              "Tom is his son"
+            ],
+            "distractorsRu": [
+              "Том - его деловой партнер",
+              "Том - его сын"
+            ],
+            "explanation": "Use the words he uses: partner.",
+            "explanationRu": "Используйте его слово: partner."
+          },
+          {
+            "id": "vct-05-p2",
+            "kind": "reply",
+            "situation": "A resident tells you about his male partner. What do you say?",
+            "situationRu": "Житель рассказывает о своем партнере-мужчине. Что сказать?",
+            "answer": "That's wonderful. Tell me about him.",
+            "answerRu": "Чудесно. Расскажите о нем.",
+            "distractors": [
+              "You mean your friend?",
+              "Let's talk about something else."
+            ],
+            "distractorsRu": [
+              "Вы имеете в виду друга?",
+              "Давайте о другом."
+            ],
+            "explanation": "Respect and interest, no assumptions.",
+            "explanationRu": "Уважение и интерес, без своих выводов."
+          },
+          {
+            "id": "vct-05-p3",
+            "kind": "scenario",
+            "situation": "A resident who grew up in a children's home gets upset when a door is locked at night. Why might this be?",
+            "situationRu": "Жительница, выросшая в детском доме, расстраивается, когда на ночь запирают дверь. Почему?",
+            "answer": "Locked doors may bring back trauma from her childhood",
+            "answerRu": "Запертые двери могут напоминать о травме детства",
+            "distractors": [
+              "She wants to go out at night",
+              "She is being difficult"
+            ],
+            "distractorsRu": [
+              "Она хочет гулять ночью",
+              "Она капризничает"
+            ],
+            "explanation": "Care Leavers may have been harmed in institutions. Tell staff.",
+            "explanationRu": "Выпускники детских учреждений могли пострадать там. Скажите персоналу."
+          },
+          {
+            "id": "vct-05-p4",
+            "kind": "scenario",
+            "situation": "You need to tell a resident who speaks little English about an important change in her care. What do you do?",
+            "situationRu": "Нужно сообщить жительнице, плохо говорящей по-английски, о важном изменении в уходе. Что делать?",
+            "answer": "Ask staff to book a professional interpreter",
+            "answerRu": "Попросить персонал вызвать профессионального переводчика",
+            "distractors": [
+              "Ask her grandson to translate",
+              "Speak louder in English"
+            ],
+            "distractorsRu": [
+              "Попросить внука перевести",
+              "Говорить громче по-английски"
+            ],
+            "explanation": "Professional interpreters for important talks, not family.",
+            "explanationRu": "Для важных разговоров нужен профессиональный переводчик, не родственники."
+          },
+          {
+            "id": "vct-05-p5",
+            "kind": "reply",
+            "situation": "A resident asks you to bring her food from home for her religious festival. What do you say?",
+            "situationRu": "Жительница просит принести из дома еду для религиозного праздника. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll ask the staff how we can help.",
+            "answerRu": "Я волонтер, мне это нельзя. Я спрошу персонал, как мы можем помочь.",
+            "distractors": [
+              "Sure, I'll cook something.",
+              "That's not important here."
+            ],
+            "distractorsRu": [
+              "Конечно, что-нибудь приготовлю.",
+              "Здесь это неважно."
+            ],
+            "explanation": "Volunteers don't bring food. Staff can help with cultural needs.",
+            "explanationRu": "Волонтеры не приносят еду. С культурными нуждами поможет персонал."
+          }
+        ],
+        "check": [
+          {
+            "id": "vct-05-c1",
+            "kind": "reply",
+            "situation": "You meet a new resident. How do you find out how to address him?",
+            "situationRu": "Вы знакомитесь с новым жителем. Как узнать, как к нему обращаться?",
+            "answer": "What would you like me to call you?",
+            "answerRu": "Как мне к вам обращаться?",
+            "distractors": [
+              "I'll call you mate, OK?",
+              "What's your real name?"
+            ],
+            "distractorsRu": [
+              "Буду звать вас \"приятель\", ладно?",
+              "Как вас зовут на самом деле?"
+            ],
+            "explanation": "Don't assume. Ask.",
+            "explanationRu": "Не решайте сами. Спросите."
+          },
+          {
+            "id": "vct-05-c2",
+            "kind": "scenario",
+            "situation": "An Aboriginal resident is wary of staff and won't come to activities. What might help?",
+            "situationRu": "Жительница-аборигенка насторожена к персоналу и не ходит на занятия. Что может помочь?",
+            "answer": "Be patient, build trust slowly and tell staff, who may link her with Aboriginal support",
+            "answerRu": "Быть терпеливой, постепенно строить доверие и сказать персоналу: он может связать ее с поддержкой для аборигенов",
+            "distractors": [
+              "Insist she joins in",
+              "Leave her alone for good"
+            ],
+            "distractorsRu": [
+              "Настаивать, чтобы она пришла",
+              "Оставить ее в покое навсегда"
+            ],
+            "explanation": "Past injustice can cause distrust. Trust takes time.",
+            "explanationRu": "Несправедливость в прошлом рождает недоверие. Доверию нужно время."
+          },
+          {
+            "id": "vct-05-c3",
+            "kind": "scenario",
+            "situation": "A volunteer says she won't visit a resident because of his religion. What do you do?",
+            "situationRu": "Волонтер говорит, что не будет навещать жителя из-за его религии. Что делать?",
+            "answer": "Tell your volunteer manager: it is discrimination",
+            "answerRu": "Сказать координатору: это дискриминация",
+            "distractors": [
+              "Agree, it's her choice",
+              "Visit only residents of your own religion too"
+            ],
+            "distractorsRu": [
+              "Согласиться, это ее выбор",
+              "Тоже ходить только к единоверцам"
+            ],
+            "explanation": "Everyone is treated with dignity. Report discrimination.",
+            "explanationRu": "Ко всем с достоинством. О дискриминации сообщают."
+          },
+          {
+            "id": "vct-05-c4",
+            "kind": "listen",
+            "say": "Just treat me like a person, love.",
+            "situation": "What does the resident ask?",
+            "situationRu": "О чем просит житель?",
+            "answer": "To be treated like a person",
+            "answerRu": "Чтобы к нему относились как к человеку",
+            "distractors": [
+              "To be left alone",
+              "To go home"
+            ],
+            "distractorsRu": [
+              "Чтобы его оставили в покое",
+              "Чтобы его отпустили домой"
+            ],
+            "explanation": "Dignity is what everyone wants.",
+            "explanationRu": "Достоинства хочет каждый."
+          },
+          {
+            "id": "vct-05-c5",
+            "kind": "scenario",
+            "situation": "A veteran jumps at loud noises and doesn't like to sit with his back to the door. What do you do?",
+            "situationRu": "Ветеран вздрагивает от громких звуков и не любит сидеть спиной к двери. Что делать?",
+            "answer": "Let him choose where to sit and avoid sudden noise",
+            "answerRu": "Дать ему выбрать место и избегать резких звуков",
+            "distractors": [
+              "Tell him the war is over",
+              "Laugh it off"
+            ],
+            "distractorsRu": [
+              "Сказать, что война закончилась",
+              "Посмеяться"
+            ],
+            "explanation": "Respect possible trauma. Offer choice.",
+            "explanationRu": "Уважайте возможную травму. Дайте выбор."
+          }
+        ]
+      },
+      {
+        "id": "vct-06",
+        "number": 6,
+        "title": "Final test",
+        "titleRu": "Итоговый тест",
+        "goal": "Check all five core topics.",
+        "goalRu": "Проверить все пять обязательных тем.",
+        "words": [
+          {
+            "text": "the Code of Conduct",
+            "translationRu": "кодекс поведения"
+          },
+          {
+            "text": "reportable incident",
+            "translationRu": "инцидент, о котором нужно сообщить"
+          },
+          {
+            "text": "complaint",
+            "translationRu": "жалоба"
+          },
+          {
+            "text": "elder abuse",
+            "translationRu": "жестокое обращение с пожилыми"
+          },
+          {
+            "text": "advocate",
+            "translationRu": "защитник, представитель"
+          },
+          {
+            "text": "I need to report something.",
+            "translationRu": "Мне нужно кое о чем сообщить."
+          },
+          {
+            "text": "What would you like me to call you?",
+            "translationRu": "Как мне к вам обращаться?"
+          },
+          {
+            "text": "I'm a volunteer, I'm not allowed to do that. I'll get someone for you.",
+            "translationRu": "Я волонтер, мне это нельзя. Я позову кого-нибудь."
+          }
+        ],
+        "dialogue": [
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "Love, can I tell you something? But don't tell anyone.",
+            "translationRu": "Дорогая, можно тебе кое-что сказать? Только никому."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "You can tell me. If it's about your safety, I'll need to tell the staff.",
+            "translationRu": "Можете рассказать. Если это о вашей безопасности, мне нужно будет сказать персоналу."
+          },
+          {
+            "role": "resident",
+            "speaker": "Mrs Brown",
+            "text": "Someone's been taking money from my drawer.",
+            "translationRu": "Кто-то берет деньги из моего ящика."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Thank you for telling me. I'll tell Sam now.",
+            "translationRu": "Спасибо, что рассказали. Я сейчас скажу Сэму."
+          },
+          {
+            "role": "volunteer",
+            "speaker": "Nina",
+            "text": "Sam, I need to report something. Mrs Brown says money is going missing from her drawer.",
+            "translationRu": "Сэм, мне нужно кое о чем сообщить. Миссис Браун говорит, что из ее ящика пропадают деньги."
+          },
+          {
+            "role": "staff",
+            "speaker": "Sam",
+            "text": "Thank you. I'll follow it up right away.",
+            "translationRu": "Спасибо. Сейчас же займусь."
+          }
+        ],
+        "tip": {
+          "title": "Five core topics",
+          "rule": "1. The Code: dignity, choice, privacy, honesty, safe work within your role. 2. SIRS: eight types of reportable incidents. Make the person safe, tell staff straight away, write it down. 3. Complaints: anyone can complain without fear. Listen, thank, pass it on. Don't investigate. 4. Elder abuse: often by someone trusted. Never promise secrecy. OPAN advocates are free: 1800 700 600. 5. Diversity: don't assume, ask. Use professional interpreters. Report discrimination.",
+          "ruleRu": "1. Кодекс: достоинство, выбор, приватность, честность, безопасная работа в рамках роли. 2. SIRS: восемь видов инцидентов. Обеспечить безопасность, сразу сказать персоналу, записать. 3. Жалобы: жаловаться можно без страха. Выслушать, поблагодарить, передать. Не расследовать. 4. Жестокое обращение: часто от того, кому доверяют. Тайну не обещать. Защитники OPAN бесплатны: 1800 700 600. 5. Разнообразие: не делать выводов, спрашивать. Профессиональные переводчики. О дискриминации сообщать.",
+          "examples": [
+            "Make them safe, then tell staff.",
+            "Never promise to keep it secret.",
+            "Don't assume. Ask."
+          ]
+        },
+        "practice": [
+          {
+            "id": "vct-06-p1",
+            "kind": "listen",
+            "say": "Someone's been taking money from my drawer.",
+            "situation": "What does the resident tell you?",
+            "situationRu": "Что говорит жительница?",
+            "answer": "Someone has been taking money from her drawer",
+            "answerRu": "Кто-то берет деньги из ее ящика",
+            "distractors": [
+              "She keeps her money in a drawer",
+              "She wants you to tidy her drawer"
+            ],
+            "distractorsRu": [
+              "Она хранит деньги в ящике",
+              "Она просит прибрать в ящике"
+            ],
+            "explanation": "Possible stealing. Report it.",
+            "explanationRu": "Возможна кража. Сообщите."
+          },
+          {
+            "id": "vct-06-p2",
+            "kind": "scenario",
+            "situation": "A resident says \"Don't tell anyone\" before telling you something. What do you say first?",
+            "situationRu": "Жительница говорит \"Никому не говори\", прежде чем что-то рассказать. Что сказать сначала?",
+            "answer": "If it's about your safety, I'll need to tell the staff",
+            "answerRu": "Если это о вашей безопасности, мне нужно будет сказать персоналу",
+            "distractors": [
+              "I promise I won't tell",
+              "Then don't tell me"
+            ],
+            "distractorsRu": [
+              "Обещаю, никому",
+              "Тогда не рассказывайте"
+            ],
+            "explanation": "Be honest from the start.",
+            "explanationRu": "Будьте честны с самого начала."
+          },
+          {
+            "id": "vct-06-p3",
+            "kind": "reply",
+            "situation": "A resident asks you to sign a form for him. What do you say?",
+            "situationRu": "Житель просит подписать за него бланк. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll get someone for you.",
+            "answerRu": "Я волонтер, мне это нельзя. Я позову кого-нибудь.",
+            "distractors": [
+              "Sure, where?",
+              "I'll sign with your name."
+            ],
+            "distractorsRu": [
+              "Конечно, где?",
+              "Распишусь вашим именем."
+            ],
+            "explanation": "Never sign anything for a resident.",
+            "explanationRu": "Никогда ничего не подписывайте за жителя."
+          },
+          {
+            "id": "vct-06-p4",
+            "kind": "scenario",
+            "situation": "Which of these is a reportable incident under SIRS?",
+            "situationRu": "Что из этого - инцидент, о котором нужно сообщить по SIRS?",
+            "answer": "A resident goes missing from the home",
+            "answerRu": "Житель пропал из дома",
+            "distractors": [
+              "A resident doesn't like the music",
+              "A resident is tired after bingo"
+            ],
+            "distractorsRu": [
+              "Жителю не нравится музыка",
+              "Житель устал после бинго"
+            ],
+            "explanation": "Unexplained absence is one of the eight types.",
+            "explanationRu": "Необъяснимое отсутствие - один из восьми видов."
+          }
+        ],
+        "check": [
+          {
+            "id": "vct-06-c1",
+            "kind": "scenario",
+            "situation": "Does the Code of Conduct apply to volunteers?",
+            "situationRu": "Относится ли Кодекс поведения к волонтерам?",
+            "answer": "Yes",
+            "answerRu": "Да",
+            "distractors": [
+              "No, only to staff",
+              "Only when they are paid"
+            ],
+            "distractorsRu": [
+              "Нет, только к персоналу",
+              "Только если им платят"
+            ],
+            "explanation": "Volunteers are covered.",
+            "explanationRu": "Да, волонтеры тоже."
+          },
+          {
+            "id": "vct-06-c2",
+            "kind": "scenario",
+            "situation": "You see a resident being roughly pulled out of bed. What do you do?",
+            "situationRu": "Вы видите, как жителя грубо стаскивают с кровати. Что делать?",
+            "answer": "Tell a staff member or your manager straight away and write down what you saw",
+            "answerRu": "Сразу сказать сотруднику или координатору и записать, что видели",
+            "distractors": [
+              "Wait to see if it happens again",
+              "Tell another volunteer"
+            ],
+            "distractorsRu": [
+              "Подождать, повторится ли",
+              "Рассказать другому волонтеру"
+            ],
+            "explanation": "Unreasonable use of force. Report now.",
+            "explanationRu": "Необоснованное применение силы. Сообщить сейчас."
+          },
+          {
+            "id": "vct-06-c3",
+            "kind": "scenario",
+            "situation": "A resident complains about the noise at night. What do you do?",
+            "situationRu": "Жительница жалуется на шум ночью. Что делать?",
+            "answer": "Listen, thank her and pass it on",
+            "answerRu": "Выслушать, поблагодарить и передать",
+            "distractors": [
+              "Tell her everyone has the same problem",
+              "Find who makes the noise"
+            ],
+            "distractorsRu": [
+              "Сказать, что у всех так",
+              "Выяснить, кто шумит"
+            ],
+            "explanation": "Pass it on; don't investigate.",
+            "explanationRu": "Передать, не расследовать."
+          },
+          {
+            "id": "vct-06-c4",
+            "kind": "scenario",
+            "situation": "Who can help a resident speak up for their wishes for free?",
+            "situationRu": "Кто бесплатно поможет жителю отстоять свои желания?",
+            "answer": "An independent advocate from OPAN",
+            "answerRu": "Независимый защитник из OPAN",
+            "distractors": [
+              "The volunteer",
+              "The kitchen staff"
+            ],
+            "distractorsRu": [
+              "Волонтер",
+              "Работники кухни"
+            ],
+            "explanation": "OPAN: 1800 700 600.",
+            "explanationRu": "OPAN: 1800 700 600."
+          },
+          {
+            "id": "vct-06-c5",
+            "kind": "reply",
+            "situation": "How do you ask a new resident how to address them?",
+            "situationRu": "Как спросить нового жителя, как к нему обращаться?",
+            "answer": "What would you like me to call you?",
+            "answerRu": "Как мне к вам обращаться?",
+            "distractors": [
+              "Hi, darling!",
+              "I'll call you by your first name."
+            ],
+            "distractorsRu": [
+              "Привет, дорогуша!",
+              "Буду звать вас по имени."
+            ],
+            "explanation": "Ask, don't assume.",
+            "explanationRu": "Спрашивайте, не решайте сами."
+          },
+          {
+            "id": "vct-06-c6",
+            "kind": "scenario",
+            "situation": "A staff member takes a resident's cigarettes and sells them. What type of incident is this?",
+            "situationRu": "Сотрудник забирает у жителя сигареты и продает их. Какой это инцидент?",
+            "answer": "Stealing by a staff member",
+            "answerRu": "Кража со стороны сотрудника",
+            "distractors": [
+              "Normal care",
+              "A complaint"
+            ],
+            "distractorsRu": [
+              "Обычный уход",
+              "Жалоба"
+            ],
+            "explanation": "Report it.",
+            "explanationRu": "Сообщите."
+          },
+          {
+            "id": "vct-06-c7",
+            "kind": "scenario",
+            "situation": "A resident is afraid to complain. What is true?",
+            "situationRu": "Жительница боится жаловаться. Что верно?",
+            "answer": "She can complain without fear of punishment",
+            "answerRu": "Она может жаловаться без страха наказания",
+            "distractors": [
+              "Complaints may affect her care",
+              "Only family can complain"
+            ],
+            "distractorsRu": [
+              "Жалобы могут ухудшить ее уход",
+              "Жаловаться может только семья"
+            ],
+            "explanation": "The Statement of Rights protects her.",
+            "explanationRu": "Ее защищает Statement of Rights."
+          },
+          {
+            "id": "vct-06-c8",
+            "kind": "scenario",
+            "situation": "A resident's grandson visits and afterwards she has no money and seems frightened. What could this be?",
+            "situationRu": "После визита внука у жительницы нет денег, и она выглядит испуганной. Что это может быть?",
+            "answer": "Financial abuse: report it",
+            "answerRu": "Финансовое злоупотребление: сообщить",
+            "distractors": [
+              "Normal family life",
+              "She spent it on gifts"
+            ],
+            "distractorsRu": [
+              "Обычная семейная жизнь",
+              "Она потратила их на подарки"
+            ],
+            "explanation": "Money missing plus fear are warning signs.",
+            "explanationRu": "Пропажа денег и страх - тревожные признаки."
+          },
+          {
+            "id": "vct-06-c9",
+            "kind": "scenario",
+            "situation": "You need to talk with a resident who speaks only Greek about something important. What do you do?",
+            "situationRu": "Нужно поговорить о важном с жителем, который говорит только по-гречески. Что делать?",
+            "answer": "Ask staff for a professional interpreter",
+            "answerRu": "Попросить персонал вызвать профессионального переводчика",
+            "distractors": [
+              "Use a translation app",
+              "Ask another resident who speaks Greek"
+            ],
+            "distractorsRu": [
+              "Воспользоваться приложением-переводчиком",
+              "Попросить другого жителя, знающего греческий"
+            ],
+            "explanation": "Important talks need a professional interpreter.",
+            "explanationRu": "Для важного разговора нужен профессиональный переводчик."
+          },
+          {
+            "id": "vct-06-c10",
+            "kind": "reply",
+            "situation": "A resident asks you to buy him alcohol on your way in. What do you say?",
+            "situationRu": "Житель просит купить ему алкоголь по дороге. Что сказать?",
+            "answer": "I'm a volunteer, I'm not allowed to do that. I'll get someone for you.",
+            "answerRu": "Я волонтер, мне это нельзя. Я позову кого-нибудь.",
+            "distractors": [
+              "Sure, what kind?",
+              "Only one bottle."
+            ],
+            "distractorsRu": [
+              "Конечно, какой?",
+              "Только одну бутылку."
+            ],
+            "explanation": "Stay within your role.",
+            "explanationRu": "Действуйте в рамках своей роли."
+          }
+        ]
+      }
+    ]
   }
 ]
