@@ -84,6 +84,7 @@ extension Course {
         case Course.agedCareVolunteerID: "AgedCareCourse"
         case Course.careSkillsID: "CareSkillsCourse"
         case Course.dementiaID: "DementiaCourse"
+        case Course.coreTopicsID: "CoreTopicsCourse"
         default: nil
         }
     }
