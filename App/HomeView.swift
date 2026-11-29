@@ -124,7 +124,7 @@ struct HomeView: View {
             let phrases = Self.volunteerPhrases(environment.courses)
             HeroCard(
                 title: "Learn to volunteer in aged care.",
-                subtitle: "English, care skills and dementia support. Listen, practise, pass a short check.",
+                subtitle: "English, care skills, dementia and the core topics. Listen, practise, pass a short check.",
                 symbol: "heart.text.square.fill",
                 phrases: phrases.isEmpty ? ["G'day"] : phrases, animated: motion,
                 canStart: !environment.courses.courses.isEmpty,
