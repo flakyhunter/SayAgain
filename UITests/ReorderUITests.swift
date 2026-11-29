@@ -14,15 +14,21 @@ final class ReorderUITests: InterviewPracticeUITestCase {
         XCTAssertTrue(isAbove(intro, behavioural), "Default order: intro before behavioural")
 
         // Hold the card until it lifts, drag it slowly onto the one above and hold there,
-        // so the drop target sees the drag even on a slow CI simulator.
-        behavioural.press(
-            forDuration: 1.5,
-            thenDragTo: intro,
-            withVelocity: .slow,
-            thenHoldForDuration: 1.0
-        )
+        // so the drop target sees the drag even on a slow CI simulator. On the GitHub runner
+        // the system sometimes drops the gesture before the lift, so a missed drag is tried
+        // again (up to three times); the order itself is still checked strictly below.
         let moved = NSPredicate { _, _ in behavioural.frame.midY < intro.frame.midY }
-        wait(for: [expectation(for: moved, evaluatedWith: nil)], timeout: 10)
+        for _ in 1...3 {
+            behavioural.press(
+                forDuration: 1.5,
+                thenDragTo: intro,
+                withVelocity: .slow,
+                thenHoldForDuration: 1.0
+            )
+            let landed = XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: moved, object: nil)], timeout: 5)
+            if landed == .completed { break }
+        }
+        XCTAssertTrue(isAbove(behavioural, intro), "Dragging behavioural onto intro puts it first")
 
         home.settingsButton.tap()
         let settings = SettingsScreen(app: app).waitUntilShown()
