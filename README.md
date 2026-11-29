@@ -128,6 +128,7 @@ Real findings from building this app, kept here because they are the point of th
 | "Slower" barely changed anything | User report; measured the audio length | The rate scale is not linear (+13 % only); slow mode now reads phrase by phrase with pauses (x1.45, measured) |
 | CI failed: the pinned Xcode on the runner had no matching simulator | First CI run | Use the runner's default Xcode and the latest simulator; snapshots pass across iOS 26.1 and 26.5 |
 | The app crashed on the first tap of the dictation mic | Manual check on the simulator; crash log showed a Swift 6 isolation trap | Speech and microphone callbacks are built in `nonisolated` helpers that hop to the main actor. Guarded by an opt-in UI test with the real recogniser |
+| The drag-to-reorder UI test failed twice in a row on `main` after a merge, while it passed on the pull request and locally | CI run on the merge commit; reproduced only on the slower GitHub runner (iOS 26.5) | The runner sometimes drops the press before the card lifts. The test now retries a missed drag up to three times and still asserts the final order strictly |
 | "Your own words" retold correctly with a typo was marked "Not quite" by the offline stand-in checker | Manual test | Added as an eval case: the real checker must judge meaning, not matching words |
 
 ## Project layout
