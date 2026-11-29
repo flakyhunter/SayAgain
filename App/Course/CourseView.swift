@@ -84,6 +84,7 @@ extension Course {
         case Course.agedCareVolunteerID: "AgedCareCourse"
         case Course.careSkillsID: "CareSkillsCourse"
         case Course.dementiaID: "DementiaCourse"
+        case Course.coreTopicsID: "CoreTopicsCourse"
         default: nil
         }
     }
@@ -92,6 +93,7 @@ extension Course {
         switch id {
         case Course.careSkillsID: "hands.and.sparkles.fill"
         case Course.dementiaID: "brain.head.profile"
+        case Course.coreTopicsID: "checkmark.shield.fill"
         default: "book.fill"
         }
     }
@@ -100,6 +102,7 @@ extension Course {
     var gradient: [Color] {
         switch id {
         case Course.dementiaID: [Color(red: 0.70, green: 0.56, blue: 0.98), Color(red: 0.38, green: 0.24, blue: 0.72)]
+        case Course.coreTopicsID: [Color(red: 0.45, green: 0.80, blue: 0.50), Color(red: 0.10, green: 0.50, blue: 0.30)]
         default: [Color(red: 0.36, green: 0.80, blue: 0.72), Color(red: 0.05, green: 0.45, blue: 0.50)]
         }
     }

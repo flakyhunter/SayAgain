@@ -91,10 +91,27 @@ struct ShippedCourseTests {
     @Test("The courses read as one series")
     func courseTitles() throws {
         let library = try CourseLibrary.bundled()
-        #expect(library.courses.map(\.id) == [Course.agedCareVolunteerID, Course.careSkillsID, Course.dementiaID])
-        #expect(library.courses.map(\.title) == [
-            "Aged care volunteer: English", "Aged care volunteer: Care skills", "Aged care volunteer: Dementia"
+        #expect(library.courses.map(\.id) == [
+            Course.agedCareVolunteerID, Course.careSkillsID, Course.dementiaID, Course.coreTopicsID
         ])
+        #expect(library.courses.map(\.title) == [
+            "Aged care volunteer: English", "Aged care volunteer: Care skills", "Aged care volunteer: Dementia",
+            "Aged care volunteer: Core topics"
+        ])
+    }
+
+    @Test("Core topics: one lesson per government core topic, then a final test; SIRS needs every answer right")
+    func coreTopicsShape() throws {
+        let course = try #require(try CourseLibrary.bundled().course(id: Course.coreTopicsID))
+        #expect(course.lessons.map(\.title) == [
+            "The Code of Conduct", "Serious incidents (SIRS)", "Complaints and feedback",
+            "Elder abuse and advocacy", "Diversity and inclusion", "Final test"
+        ])
+        #expect(course.lessons[1].passPercent == 100)
+        for lesson in course.lessons {
+            #expect((lesson.practice + lesson.check).count { $0.kind == .scenario } >= 2, "\(lesson.id)")
+        }
+        #expect(course.lessons.last?.check.count ?? 0 >= 10)
     }
 
     @Test("Dementia: five lessons with key points and scenarios, a long final test")
